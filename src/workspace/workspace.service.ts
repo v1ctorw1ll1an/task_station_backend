@@ -427,6 +427,7 @@ export class WorkspaceService {
           priority: task.priority,
           dueDate: task.dueDate,
           startDate: task.startDate,
+          timezone: task.timezone,
           createdAt: task.createdAt,
           updatedAt: task.updatedAt,
           columnId: task.columnId,
